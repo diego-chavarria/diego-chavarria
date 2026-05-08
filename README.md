@@ -1,4 +1,8 @@
-## Hi there 👋
+# Hi, I'm Diego 👋                                                                                                                                                                                                   
+  Senior Linux Support Engineer with 8+ years of experience.
+  Currently building DevOps expertise across IaC, containers, CI/CD, and cloud architecture.                                    
+  **Skills**: Linux • OCI • Networking                                                                       
+  **Learning**: Terraform • Ansible • Docker • Kubernetes • GitHub Actions  
 
 <!--
 **diego-chavarria/diego-chavarria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
